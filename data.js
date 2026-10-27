@@ -262,6 +262,26 @@ export const userData = {
 
     publications: [
       {
+        id: 26,
+        type: "journal",
+        title: "A Simple Radiographic Marker Technique for Reproducible Natural Head Position in Asymmetric Patients",
+        authors: "C Florentine, LM Sarhangian, CL Kuo, K Zhong, F Uribe, D Shafer",
+        publisher: "Oral Surgery, Oral Medicine, Oral Pathology and Oral Radiology",
+        year: "2026",
+        doi: "10.1016/j.oooo.2026.10.006",
+        link: "https://doi.org/10.1016/j.oooo.2026.10.006"
+      },
+      {
+        id: 25,
+        type: "journal",
+        title: "Treatment outcomes, efficiency and complications of customized ceramic brackets compared with conventional fixed orthodontic appliances",
+        authors: "B Hormozi, TF Poleti, L Romero, ML Montes, T Chandhoke, CL Kuo, K Zhong, F Uribe",
+        publisher: "The Angle Orthodontist",
+        year: "2026",
+        doi: "10.2319/030326-188.1",
+        link: "https://doi.org/10.2319/030326-188.1"
+      },
+      {
         id: 24,
         type: "journal",
         title: "Impact of Reducing Aligners' Wear Schedule from 7-Days to 3-Days on the Predictability of Tooth Movement and Treatment Efficiency: A Randomized Controlled Trial",
