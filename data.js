@@ -65,7 +65,9 @@ export const userData = {
         role: "Data Scientist II, Algorithm",
         company: "Pinterest",
         period: "Sep 2026 – Present",
-        description: [],
+        description: [
+          "A/B test, Causal Inference, Agent evaluation, methodology development"
+        ],
         image: "" 
       },
       {
@@ -261,6 +263,16 @@ export const userData = {
     ],
 
     publications: [
+      {
+        id: 27,
+        type: "journal",
+        title: "Comparison of occlusal outcomes in complex cases treated with Orthodontics-First Approach method and the Surgery-First Approach: a multicenter retrospective study",
+        authors: "R Greene, ML Montes, TF Poleti, CL Kuo, K Zhong, F Uribe",
+        publisher: "Clinical Oral Investigations",
+        year: "2026",
+        doi: "10.1007/s00784-026-07290-z",
+        link: "https://doi.org/10.1007/s00784-026-07290-z"
+      },
       {
         id: 26,
         type: "journal",
